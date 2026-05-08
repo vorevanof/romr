@@ -146,7 +146,7 @@ jobs:
 
       - run:
           name: Wait before finish
-          command: sleep 90
+          command: sleep 45
 
 workflows:
   version: 2.1
